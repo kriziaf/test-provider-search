@@ -1,0 +1,13 @@
+:root {
+  --canvas: #e9e8e6;
+  --page: #f5f4f2;
+  --card: #ffffff;
+  --ink: #1e1e1e;
+  --ink-soft: #555;
+  --ink-faint: #8a8a8a;
+  --line: #e4e2df;
+  --pill-dark: #232323;
+  --cigna-blue: #0033ff;
+  font-family: "Nunito Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
